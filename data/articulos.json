@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Shampoo Reparador Profesional",
+    "descripcion": "Shampoo con keratina y aceite de argán para cabello dañado. Repara y fortalece desde la raíz.",
+    "precio": "L. 320",
+    "marca": "L'Oréal Professionnel",
+    "imagen": "images/product_haircare.png",
+    "categoria": "cabello",
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "nombre": "Acondicionador Hidratante",
+    "descripcion": "Acondicionador de hidratación profunda que deja el cabello suave, sedoso y manejable.",
+    "precio": "L. 280",
+    "marca": "L'Oréal Professionnel",
+    "imagen": "images/product_haircare.png",
+    "categoria": "cabello",
+    "disponible": true
+  },
+  {
+    "id": 3,
+    "nombre": "Sérum Capilar Anti-Frizz",
+    "descripcion": "Sérum de alta potencia que controla el frizz y aporta brillo espejo al cabello.",
+    "precio": "L. 450",
+    "marca": "Moroccanoil",
+    "imagen": "images/product_haircare.png",
+    "categoria": "cabello",
+    "disponible": true
+  },
+  {
+    "id": 4,
+    "nombre": "Mascarilla Capilar Nutritiva",
+    "descripcion": "Tratamiento intensivo con vitaminas y proteínas para restaurar la vitalidad del cabello.",
+    "precio": "L. 380",
+    "marca": "Kérastase",
+    "imagen": "images/product_haircare.png",
+    "categoria": "cabello",
+    "disponible": true
+  },
+  {
+    "id": 5,
+    "nombre": "Esmalte Semi-permanente",
+    "descripcion": "Esmalte de larga duración con acabado gel. Disponible en más de 30 colores vibrantes.",
+    "precio": "L. 180",
+    "marca": "OPI",
+    "imagen": "images/service_nails.png",
+    "categoria": "uñas",
+    "disponible": true
+  },
+  {
+    "id": 6,
+    "nombre": "Crema Facial Hidratante",
+    "descripcion": "Crema de día con protección SPF 30 y ácido hialurónico para una piel radiante.",
+    "precio": "L. 520",
+    "marca": "La Roche-Posay",
+    "imagen": "images/service_facial.png",
+    "categoria": "facial",
+    "disponible": true
+  },
+  {
+    "id": 7,
+    "nombre": "Aceite de Argán Puro",
+    "descripcion": "Aceite 100% orgánico para cabello y piel. Hidrata, nutre y protege contra el calor.",
+    "precio": "L. 350",
+    "marca": "Moroccanoil",
+    "imagen": "images/product_haircare.png",
+    "categoria": "cabello",
+    "disponible": true
+  },
+  {
+    "id": 8,
+    "nombre": "Kit de Brochas Profesionales",
+    "descripcion": "Set de 12 brochas de maquillaje profesional con estuche de cuero sintético premium.",
+    "precio": "L. 650",
+    "marca": "MAC Cosmetics",
+    "imagen": "images/service_facial.png",
+    "categoria": "maquillaje",
+    "disponible": false
+  }
+]
